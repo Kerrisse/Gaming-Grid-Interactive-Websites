@@ -1,0 +1,148 @@
+/* GENERAL STYLING */
+body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ background: #0f172a; /* dark navy */
+ color: #f1f5f9; /* light text */
+}
+/* HEADER */
+header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background: #020617;
+ padding: 20px;
+}
+nav ul {
+ display: flex;
+ gap: 20px;
+ list-style: none;
+}
+nav a {
+ color: #38bdf8;
+ text-decoration: none;
+}
+nav a:hover {
+ color: #22c55e;
+}
+/* SECTION STYLING */
+section {
+ padding: 40px;
+}
+/* HEADINGS */
+h2, h3 {
+ color: #22c55e; /* neon green */
+}
+/* HERO SECTION */
+.hero {
+ text-align: center;
+ background: linear-gradient(to right, #020617, #1e293b);
+ padding: 60px;
+}
+/* BUTTONS (CTA) */
+.btn {
+ background: #22c55e;
+ color: #020617;
+ padding: 12px 25px;
+ margin: 10px;
+ display: inline-block;
+ border-radius: 5px;
+}
+.btn.secondary {
+ background: #38bdf8;
+}
+.btn:hover {
+ opacity: 0.8;
+}
+/* GRID LAYOUT */
+.grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap: 20px;
+}
+/* CARDS */
+.card {
+ background: #1e293b;
+ padding: 20px;
+ border-radius: 10px;
+ transition: transform 0.3s;
+}
+.card:hover {
+ transform: scale(1.05);
+}
+/* IMAGES */
+img {
+ width: 100%;
+ height: auto;
+ border-radius: 8px;
+}
+/* TEAM SECTION */
+.team {
+ display: flex;
+ gap: 20px;
+ flex-wrap: wrap;
+}
+/* FORM STYLING */
+form {
+ background: #1e293b;
+ padding: 30px;
+ border-radius: 10px;
+ max-width: 500px;
+}
+input, textarea {
+ width: 100%;
+ padding: 10px;
+ margin-bottom: 15px;
+ border: none;
+ border-radius: 5px;
+}
+/* CONTACT PAGE */
+iframe {
+ margin-top: 20px;
+ border-radius: 10px;
+}
+/* FOOTER */
+footer {
+ text-align: center;
+ background: #020617;
+ padding: 15px;
+}
+/* TABLET VIEW */
+@media (max-width: 768px) {
+ header {
+   flex-direction: column;
+   text-align: center;
+ }
+ nav ul {
+   flex-direction: column;
+   gap: 10px;
+ }
+ .hero {
+   padding: 40px 20px;
+ }
+ .grid {
+   grid-template-columns: 1fr 1fr;
+ }
+ .team {
+   flex-direction: column;
+ }
+}
+/* MOBILE VIEW */
+@media (max-width: 480px) {
+ h1 {
+   font-size: 20px;
+ }
+ h2 {
+   font-size: 18px;
+ }
+ .grid {
+   grid-template-columns: 1fr;
+ }
+ .btn {
+   width: 100%;
+   text-align: center;
+ }
+ form {
+   width: 100%;
+ }
+}
